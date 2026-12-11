@@ -1,21 +1,19 @@
-const CACHE = 'oatf-v6.9.2';
+const CACHE = 'oatf-legacy-v1';
 const SCOPE = new URL(self.registration.scope);
 const CORE_PATHS = [
   '',
   'index.html',
   '404.html',
   'manifest.webmanifest',
-  'assets/app.css',
-  'assets/app.js',
+  'assets/legacy.css',
+  'assets/legacy.js',
   'assets/favicon.svg',
   'assets/icons/icon-192.png',
   'assets/icons/icon-512.png',
   'assets/icons/apple-touch-icon.png',
-  'assets/images/oatf-logo-fallback.svg',
-  'assets/images/hero-fallback.svg',
-  'assets/images/riverside-fallback.svg',
-  'assets/images/sandiego-fallback.svg',
-  'assets/images/orangecounty-fallback.svg'
+  'assets/images/oatf-logo.png',
+  'assets/images/oatf-hero-1200x950.jpg',
+  'assets/images/dabby-official.png'
 ];
 const CORE = CORE_PATHS.map(path => new URL(path, SCOPE).href);
 
